@@ -1,0 +1,8 @@
+{
+  "name": "AutoPost IGTG 28.07 настраиваю инсту",
+  "description": "Автоматическая публикация в Instagram",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
